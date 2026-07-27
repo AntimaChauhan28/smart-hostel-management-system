@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hostel Management System",
+  "description": "Full-stack hostel management platform with JWT authentication, RBAC (Students, Wardens, Admins), normalized database, room allocation, fee management, complaint tracking, attendance, and visitor management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
